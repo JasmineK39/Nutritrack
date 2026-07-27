@@ -1,6 +1,6 @@
 # NutriTrack
 
-NutriTrack is a web application designed to help users track their food intake and nutritional information. It provides features for managing food items, viewing nutritional details, and tracking personal dietary habits.
+NutriTrack is a smart nutrition tracker that scans packaged food ingredients, gives color-coded warnings for harmful content, allows users to search for nutrition info, and track daily intake using BMI, BMR, and TDEE.
 
 ## Features
 
@@ -106,3 +106,4 @@ Contributions are welcome! Please fork the repository and submit pull requests.
 ## License
 
 This project is open-source and available under the [MIT License](https://opensource.org/licenses/MIT). (You can change this to your preferred license.)
+
